@@ -1,0 +1,8 @@
+C:\Dev\Emplyoee\Employee.webapi\Employee.webapi\obj\Debug\net8.0\Employee.webapi.csproj.AssemblyReference.cache
+C:\Dev\Emplyoee\Employee.webapi\Employee.webapi\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Dev\Emplyoee\Employee.webapi\Employee.webapi\obj\Debug\net8.0\Employee.webapi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dev\Emplyoee\Employee.webapi\Employee.webapi\obj\Debug\net8.0\Employee.webapi.AssemblyInfoInputs.cache
+C:\Dev\Emplyoee\Employee.webapi\Employee.webapi\obj\Debug\net8.0\Employee.webapi.AssemblyInfo.cs
+C:\Dev\Emplyoee\Employee.webapi\Employee.webapi\obj\Debug\net8.0\Employee.webapi.csproj.CoreCompileInputs.cache
+C:\Dev\Emplyoee\Employee.webapi\Employee.webapi\obj\Debug\net8.0\Employee.webapi.MvcApplicationPartsAssemblyInfo.cs
+C:\Dev\Emplyoee\Employee.webapi\Employee.webapi\obj\Debug\net8.0\Employee.webapi.MvcApplicationPartsAssemblyInfo.cache
