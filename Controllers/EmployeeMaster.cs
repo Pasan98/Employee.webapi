@@ -89,7 +89,9 @@ namespace Employee.webapi.Controllers
                 if (!ModelState.IsValid)
                     return BadRequest(ModelState);
 
-                var user = await _context.Employees.FirstOrDefaultAsync(x => x.email == model.email && x.contactNo == model.contactNo);
+                var user = await _context.Employees.FirstOrDefaultAsync(x => x.email == model.email 
+                //&& x.contactNo == model.contactNo
+                );
 
                 if (user == null)
                     return Unauthorized(new { Message = "Invalid Email or password" });

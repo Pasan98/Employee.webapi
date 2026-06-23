@@ -1,5 +1,95 @@
 [
   {
+    "ContainingType": "Employee.webapi.Controllers.DeisgnationMaster",
+    "Method": "AddDesignation",
+    "RelativePath": "api/DeisgnationMaster/AddDesignation",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "designation",
+        "Type": "Employee.webapi.Model.Designation",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Employee.webapi.Controllers.DeisgnationMaster",
+    "Method": "DeleteDesignation",
+    "RelativePath": "api/DeisgnationMaster/DeleteDesignation/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Employee.webapi.Controllers.DeisgnationMaster",
+    "Method": "GetDesignations",
+    "RelativePath": "api/DeisgnationMaster/GetAllDesignations",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Employee.webapi.Controllers.DeisgnationMaster",
+    "Method": "UpdateDesignation",
+    "RelativePath": "api/DeisgnationMaster/UpdateDesignation",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "designation",
+        "Type": "Employee.webapi.Model.Designation",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Employee.webapi.Controllers.DepartmentMaster",
+    "Method": "AddDepartment",
+    "RelativePath": "api/DepartmentMaster/AddDepartment",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dept",
+        "Type": "Employee.webapi.Model.Department",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Employee.webapi.Controllers.DepartmentMaster",
+    "Method": "DeleteDepartment",
+    "RelativePath": "api/DepartmentMaster/DeleteDepartment/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "Employee.webapi.Controllers.DepartmentMaster",
     "Method": "GetDepartments",
     "RelativePath": "api/DepartmentMaster/GetAllDepartments",
@@ -7,6 +97,96 @@
     "IsController": true,
     "Order": 0,
     "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Employee.webapi.Controllers.DepartmentMaster",
+    "Method": "UpdateDepartment",
+    "RelativePath": "api/DepartmentMaster/UpdateDepartment",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dept",
+        "Type": "Employee.webapi.Model.Department",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Employee.webapi.Controllers.EmployeeMaster",
+    "Method": "AddEmployee",
+    "RelativePath": "api/EmployeeMaster/AddEmployee",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeesdetail",
+        "Type": "Employee.webapi.Model.EmployeeModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Employee.webapi.Controllers.EmployeeMaster",
+    "Method": "DeleteEmployee",
+    "RelativePath": "api/EmployeeMaster/DeleteEmployee/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Employee.webapi.Controllers.EmployeeMaster",
+    "Method": "GetEmployees",
+    "RelativePath": "api/EmployeeMaster/GetAllEmployees",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Employee.webapi.Controllers.EmployeeMaster",
+    "Method": "Login",
+    "RelativePath": "api/EmployeeMaster/Login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "Employee.webapi.Model.EmployeeModel\u002BLoginDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Employee.webapi.Controllers.EmployeeMaster",
+    "Method": "UpdateEmployee",
+    "RelativePath": "api/EmployeeMaster/UpdateEmployee",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employees",
+        "Type": "Employee.webapi.Model.EmployeeModel",
+        "IsRequired": true
+      }
+    ],
     "ReturnTypes": []
   },
   {

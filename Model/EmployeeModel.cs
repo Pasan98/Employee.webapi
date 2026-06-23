@@ -23,18 +23,18 @@ namespace Employee.webapi.Model
         public string address { get; set; } = string.Empty;
         public int designationId { get; set; }
         //[Required, MaxLength(50)]
-        public DateTime createdDate { get; set; }
-        public DateTime modifyDate { get; set; }
+        public DateTime? createdDate { get; set; }
+        public DateTime? modifyDate { get; set; }
 
         public string role { get; set; } = string.Empty;
 
         public class LoginDto
         {
-            [Required]
-            [EmailAddress]
+            //[Required]
+            //[EmailAddress]
             public string email { get; set; } = string.Empty;
             
-           [Required]
+           //[Required]
            public string contactNo { get; set; } = string.Empty;
         }
 

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Employee.webapi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+333c55aa9f3c6daccdaef6dfe7cee416252cee99")]
 [assembly: System.Reflection.AssemblyProductAttribute("Employee.webapi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Employee.webapi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
